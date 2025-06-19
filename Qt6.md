@@ -19,3 +19,13 @@
 - Verify minibrowser example works
 
 INFO: The webview only works in windows through MSVC.
+
+# Debugging
+
+To be able to debug MSVC applications, enable the following in Qt Maintenance Tool
+
+- Qt -> Qtversion -> Qt Debug Information Files
+
+- Qt Creator -> CDB Debugger support
+
+Make sure to include the CDB debugger under Edit -> Preferences -> Kits -> MSVC version (usually autodetected)

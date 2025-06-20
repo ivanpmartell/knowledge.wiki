@@ -29,3 +29,18 @@ To be able to debug MSVC applications, enable the following in Qt Maintenance To
 - Qt Creator -> CDB Debugger support
 
 Make sure to include the CDB debugger under Edit -> Preferences -> Kits -> MSVC version (usually autodetected)
+
+# Deploying
+
+On Windows (MSVC):
+
+- Use windeployqt6 (By default under ```C:\Qt\{version}\msvc{version}_{architecture}\bin\```)
+  - If using QML files, utilize ```--qmldir``` option pointing to the directory containing the QML files.
+  - Necessary to point to the path of the release version of your application compiled through QtCreator.
+
+On Linux:
+
+- Use CQtDeployer ([https://github.com/QuasarApp/CQtDeployer](https://github.com/QuasarApp/CQtDeployer))
+  - If using qmake, utilize ```-qmake``` option pointing to the path of the qmake executable.
+  - If using QML files, utilize ```-qmlDir``` option pointing to the directory containing the QML files.
+  - Necessary to point to the binary release version compile through QtCreator utilizing ```-bin``` option.

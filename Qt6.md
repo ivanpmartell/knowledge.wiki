@@ -44,3 +44,17 @@ On Linux:
   - If using qmake, utilize ```-qmake``` option pointing to the path of the qmake executable.
   - If using QML files, utilize ```-qmlDir``` option pointing to the directory containing the QML files.
   - Necessary to point to the binary release version compile through QtCreator utilizing ```-bin``` option.
+
+## Building
+
+- QMake
+  - Requires a project file (```.pro```) and creates Makefiles automatically from the project file.
+
+-CMake
+  - Requires manually created CMakeLists.txt in every folder you have source files.
+  - Usually makes use of Ninja generator for parallel and speed improvements in cross-platform projects.
+  - Usage for windows projects (assumes building in the ```build``` directory):
+    ```
+    cmake.exe -DCMAKE_PREFIX_PATH=C:\Qt\6.9.1\msvc2022_64 -S . -B build
+    cmake.exe --build build
+    ```

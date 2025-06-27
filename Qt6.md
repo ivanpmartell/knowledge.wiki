@@ -24,7 +24,7 @@ INFO: The webview only works in windows through MSVC.
 
 To be able to debug MSVC applications, enable the following in Qt Maintenance Tool
 
-- Qt -> Qtversion -> Qt Debug Information Files
+- Qt -> {Qtversion} -> Qt Debug Information Files
 
 - Qt Creator -> CDB Debugger support
 
@@ -47,10 +47,10 @@ On Linux:
 
 ## Building
 
-- QMake
+- QMake (```Qt/{Qtversion}/{compiler}/bin/qmake```)
   - Requires a project file (```.pro```) and creates Makefiles automatically from the project file.
 
--CMake
+-CMake (```Qt/Tools/CMake_64/bin/cmake```)
   - Requires manually created CMakeLists.txt in every folder you have source files.
   - Usually makes use of Ninja generator for parallel and speed improvements in cross-platform projects.
   - Usage for windows projects (assumes building in the ```build``` directory):
